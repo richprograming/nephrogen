@@ -1,0 +1,2 @@
+# Raw datasets are intentionally excluded from git version control.
+# Only download datasets listed with audited provenance in data/metadata/dataset_registry.yaml.

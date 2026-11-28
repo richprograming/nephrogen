@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="ng-grad" x1="16" y1="14" x2="104" y2="106" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="55%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="ng-bg" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="112" height="112" rx="26" fill="url(#ng-bg)" stroke="#1E293B" stroke-width="2"/>
+  <!-- Stylized geometric kidney/nephron contour -->
+  <path
+    d="M66 26C44 26 30 41 30 60C30 79 44 94 66 94C80 94 89 85 89 74C89 65 81 62 76 60C81 58 89 55 89 46C89 35 80 26 66 26Z"
+    stroke="url(#ng-grad)"
+    stroke-width="4.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    fill="rgba(34,211,238,0.06)"
+  />
+  <!-- Internal molecular / single-cell constellation edges -->
+  <path
+    d="M48 47L63 42L72 54M48 47L53 63L72 54M53 63L64 78L47 75M53 63L47 75"
+    stroke="#38BDF8"
+    stroke-opacity="0.55"
+    stroke-width="1.8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Cellular state nodes -->
+  <circle cx="48" cy="47" r="4.2" fill="#22D3EE"/>
+  <circle cx="63" cy="42" r="3.6" fill="#10B981"/>
+  <circle cx="53" cy="63" r="4.8" fill="#22D3EE"/>
+  <circle cx="64" cy="78" r="3.8" fill="#10B981"/>
+  <circle cx="47" cy="75" r="3.2" fill="#38BDF8"/>
+  <!-- Discordant / innate FcγRIII+ highlight node -->
+  <circle cx="72" cy="54" r="4.4" fill="#FB7185"/>
+</svg>

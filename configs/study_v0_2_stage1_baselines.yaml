@@ -1,0 +1,32 @@
+# NEPHROGEN Stage 1 Unimodal Baseline & External Cross-Platform Validation Protocol
+# Discovery Cohort: GSE98320 (GPL15207, 1,208 kidney allograft biopsies)
+# External Tissue Cohort: GSE129166 BIOPSY subset (GPL570, n=95)
+# External Cross-Compartment Transfer Cohort: GSE129166 BLOOD subset (GPL570, n=117)
+
+experiment_name: "stage1_unimodal_baselines_v0_2"
+description: >-
+  Evaluate fold-safe unimodal bulk transcriptomic baselines on GSE98320 with discordance and
+  BK-confounder stratification, external cross-platform validation on GSE129166 biopsies, and
+  cross-compartment transfer stress testing on GSE129166 peripheral blood.
+random_seed: 42
+allow_synthetic_data: false
+
+compute:
+  device: "cpu"
+  max_workers: 4
+  memory_budget_gb: 8.0
+  require_sparse_single_cell: true
+
+validation:
+  n_splits: 5
+  group_column: "subject_id"
+  conformal_alpha: 0.10
+  calibration_bins: 10
+
+preprocessing:
+  min_gene_variance: 1.0e-6
+  standardize_within_fold: true
+
+deconvolution:
+  normalize_proportions: true
+  non_negative: true

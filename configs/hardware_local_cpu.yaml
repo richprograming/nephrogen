@@ -1,0 +1,13 @@
+# Hardware compute profile for the audited local development workstation
+# CPU: AMD Ryzen 5 4600G (6 cores / 12 threads)
+# Usable RAM: ~13.89 GB | GPU: Integrated Radeon 2 GB (no CUDA)
+
+profile_name: "local_cpu_ryzen5_14gb"
+device: "cpu"
+max_workers: 4
+memory_budget_gb: 8.0
+require_sparse_single_cell: true
+float_dtype: "float32"
+notes: >-
+  Leaves ~6 GB RAM headroom for Windows OS and tooling. Prohibits dense full-atlas
+  single-cell matrix materialization locally.

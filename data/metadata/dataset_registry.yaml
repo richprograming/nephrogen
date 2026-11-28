@@ -1,0 +1,182 @@
+# NEPHROGEN Audited Dataset Provenance Registry
+# Audited via NCBI GEO E-utilities and primary peer-reviewed literature on 2026-11-24.
+# RULE: No dataset may be downloaded into data/raw/ until its provenance, access
+# restrictions, pairing status, and limitations are documented here.
+
+registry_version: "0.2.0"
+last_audited_utc: "2026-11-25T05:45:47Z"
+
+datasets:
+  - dataset_id: "GSE98320"
+    repository: "NCBI_GEO"
+    source_url: "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE98320"
+    modality: "bulk_microarray"
+    compartment: "kidney_allograft_biopsy"
+    platform_id: "GPL15207"
+    organism: "Homo sapiens"
+    geo_sample_count: 1208
+    reported_patient_count: 1045
+    is_pooled_samples: false
+    pairing_status: "UNPAIRED"
+    access_status: "PUBLIC_OPEN"
+    license_or_terms: "NCBI GEO public repository; cite Reeve et al., JCI Insight 2017 (NCT01299168)"
+    primary_doi: "10.1172/jci.insight.94197"
+    pubmed_ids:
+      - "28614805"
+    ingestion_status: "DOWNLOADED_RAW"
+    is_synthetic: false
+    audit_notes: >-
+      Stage 0 Series Matrix audit complete (2026-11-25; SHA256 182b4846ab77...). Contains 49,395
+      probes x 1,208 biopsies, 0 missing expression cells, log2 scale [0.68, 15.38]. Provides BOTH
+      histological diagnosis (d96), 10 Banff lesion scores (1 literal '#N/A!' per numeric score),
+      and 6 molecular archetype clusters on all 1,208 biopsies. CRITICAL LIMITATION: no public
+      patient_id or center_id column exists in Series Matrix (~13.5% repeat biopsies reported in
+      paper), so internal CV is biopsy-level and external validation is mandatory.
+
+  - dataset_id: "GSE224445"
+    repository: "NCBI_GEO"
+    source_url: "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE224445"
+    modality: "scrna_abseq_targeted"
+    compartment: "peripheral_blood_pbmc"
+    platform_id: "GPL20795"
+    organism: "Homo sapiens"
+    geo_sample_count: 4
+    reported_patient_count: 12
+    is_pooled_samples: true
+    pairing_status: "UNPAIRED"
+    access_status: "PUBLIC_OPEN"
+    license_or_terms: "NCBI GEO public repository; cite HLA 2023 (PMID 37038287)"
+    primary_doi: "10.1111/tan.15061"
+    pubmed_ids:
+      - "37038287"
+    ingestion_status: "PREPROCESSED"
+    is_synthetic: false
+    audit_notes: >-
+      Stage 3 sparse ingestion complete (2026-11-25): 4 BD Rhapsody cartridges (44,855 raw ->
+      32,081 demuxed post-QC PBMCs x 370 overlapping targeted mRNA genes, excluding 20 AbSeq
+      pAbO columns). CRITICAL BATCH CATCH: BPAR (10,473) and STA (7,391) share Bead0+Bead2
+      (unconfounded), whereas TOT (14,217) resides exclusively in Bead1+Bead3 and must not be
+      compared naively against BPAR/STA. NOT kidney spatial transcriptomics.
+
+  - dataset_id: "GSE151671"
+    repository: "NCBI_GEO"
+    source_url: "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE151671"
+    modality: "scrna_seq"
+    compartment: "kidney_allograft_biopsy"
+    platform_id: "GPL16791"
+    organism: "Homo sapiens"
+    geo_sample_count: 3
+    reported_patient_count: 3
+    is_pooled_samples: false
+    pairing_status: "UNPAIRED"
+    access_status: "PUBLIC_OPEN"
+    license_or_terms: "NCBI GEO / SRA PRJNA636807 public repository; cite Suryawanshi et al., PLOS ONE 2022"
+    primary_doi: "10.1371/journal.pone.0267704"
+    pubmed_ids:
+      - "35657798"
+    ingestion_status: "PREPROCESSED"
+    is_synthetic: false
+    audit_notes: >-
+      Stage 2 sparse ingestion complete (2026-11-25): 3 DGE libraries (HK native, AK1 TG/MVI,
+      AK2 active ABMR), 18,000 raw cells -> 7,423 post-QC cells x 16,063 genes in CSR float32.
+      Recovered all 9 canonical kidney allograft cell states (6,670 assigned cells, 360 markers).
+      Pilot donor count (n=3) remains an explicit limitation.
+
+  - dataset_id: "GSE298312"
+    repository: "NCBI_GEO"
+    source_url: "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE298312"
+    modality: "scrna_seq"
+    compartment: "peripheral_blood_pbmc"
+    platform_id: "GPL18573"
+    organism: "Homo sapiens"
+    geo_sample_count: 2
+    reported_patient_count: 20
+    is_pooled_samples: true
+    pairing_status: "UNPAIRED"
+    access_status: "PUBLIC_OPEN"
+    license_or_terms: "NCBI GEO public repository; cite Liu et al., Frontiers in Genetics 2025"
+    primary_doi: "10.3389/fgene.2025.1588941"
+    pubmed_ids:
+      - "40584830"
+      - "40734709"
+    ingestion_status: "PREPROCESSED"
+    is_synthetic: false
+    audit_notes: >-
+      Stage 3 sparse ingestion complete (2026-11-25): 2 pooled 10x MTX libraries (15,982 raw ->
+      15,763 post-QC PBMCs x 16,432 genes; PTRI=9,827, Ctrl=5,936). Recovered 6 canonical PBMC
+      states. CRITICAL BIOLOGICAL CATCH: PTRI vs Ctrl top upregulated genes include steroid-
+      response markers (FKBP5, TSC22D3) and HBB; zero-shot blood transfer fails (AUROC 0.43-0.54).
+
+  - dataset_id: "GSE129166"
+    repository: "NCBI_GEO"
+    source_url: "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE129166"
+    modality: "bulk_microarray"
+    compartment: "kidney_allograft_biopsy"
+    platform_id: "GPL570"
+    organism: "Homo sapiens"
+    geo_sample_count: 212
+    reported_patient_count: null
+    is_pooled_samples: false
+    pairing_status: "UNPAIRED"
+    access_status: "PUBLIC_OPEN"
+    license_or_terms: "NCBI GEO public repository; verify primary citation PMID 31378695 prior to ingestion"
+    primary_doi: null
+    pubmed_ids:
+      - "31378695"
+    ingestion_status: "DOWNLOADED_RAW"
+    is_synthetic: false
+    audit_notes: >-
+      Stage 0 Series Matrix audit complete (2026-11-25; SHA256 e5f5ab8eb686...). Contains 54,675
+      probes x 212 samples, 0 missing cells, log2 scale [2.32, 15.30], 17,115 unambiguous HGNC
+      genes shared with GPL15207 (90.85% coverage). CRITICAL AUDIT FINDING: mixes two compartments
+      — 95 kidney allograft biopsies (22 ABMR+, 16 Borderline, 4 TCMR) and 117 peripheral BLOOD
+      samples (30 ABMR+, 19 Borderline, 7 TCMR). No public patient_id links Blood and Biopsy 1:1;
+      compartments MUST be analyzed strictly separately.
+
+  - dataset_id: "GSE36059"
+    repository: "NCBI_GEO"
+    source_url: "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE36059"
+    modality: "bulk_microarray"
+    compartment: "kidney_allograft_biopsy"
+    platform_id: "GPL570"
+    organism: "Homo sapiens"
+    geo_sample_count: 411
+    reported_patient_count: null
+    is_pooled_samples: false
+    pairing_status: "UNPAIRED"
+    access_status: "PUBLIC_OPEN"
+    license_or_terms: "NCBI GEO public repository; cite Halloran/Reeve studies (PMIDs 23356949, 24700874, 25377077)"
+    primary_doi: null
+    pubmed_ids:
+      - "23356949"
+      - "24700874"
+      - "25377077"
+    ingestion_status: "AUDITED_NOT_DOWNLOADED"
+    is_synthetic: false
+    audit_notes: >-
+      CAUTION: Originates from the Edmonton/INTERCOM consortium associated with GSE98320.
+      Cannot be treated as an independent external validation cohort until strict center/patient
+      deduplication proves zero sample overlap with GSE98320.
+
+  - dataset_id: "GSE48581"
+    repository: "NCBI_GEO"
+    source_url: "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE48581"
+    modality: "bulk_microarray"
+    compartment: "kidney_allograft_biopsy"
+    platform_id: "GPL570"
+    organism: "Homo sapiens"
+    geo_sample_count: 306
+    reported_patient_count: null
+    is_pooled_samples: false
+    pairing_status: "UNPAIRED"
+    access_status: "PUBLIC_OPEN"
+    license_or_terms: "NCBI GEO public repository; INTERCOM study (PMIDs 23915426, 25377077)"
+    primary_doi: null
+    pubmed_ids:
+      - "23915426"
+      - "25377077"
+    ingestion_status: "AUDITED_NOT_DOWNLOADED"
+    is_synthetic: false
+    audit_notes: >-
+      CAUTION: INTERCOM multicenter study closely linked to GSE98320 (INTERCOMEX).
+      Requires formal patient/center overlap audit before any validation use.

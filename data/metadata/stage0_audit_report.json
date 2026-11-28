@@ -1,0 +1,862 @@
+{
+  "audit_stage": "stage0_geo_metadata_and_platform_audit",
+  "generated_utc": "2026-11-25T05:49:18.280204+00:00",
+  "datasets": {
+    "GSE98320": {
+      "dataset_id": "GSE98320",
+      "source_file": "data\\raw\\geo\\GSE98320\\GSE98320_series_matrix.txt.gz",
+      "file_size_bytes": 317432010,
+      "sha256": "182b4846ab77dc7f4a9f635a54f4ce572e4a5d2820c73105c31eb4620f45f870",
+      "series_title": "Assessing rejection-related disease in kidney transplant biopsies based on archetypal analysis of molecular phenotypes",
+      "platform_ids": [
+        "GPL15207"
+      ],
+      "n_metadata_samples": 1208,
+      "sample_id_prefix_examples": [
+        "GSM2590943",
+        "GSM2590944",
+        "GSM2590945",
+        "GSM2590946",
+        "GSM2590947"
+      ],
+      "characteristic_fields": [
+        {
+          "field_name": "sample_source_name_ch1",
+          "non_missing_count": 1208,
+          "missing_count": 0,
+          "unique_count": 1,
+          "top_values": [
+            [
+              "kidney biopsy",
+              1208
+            ]
+          ]
+        },
+        {
+          "field_name": "sample_title",
+          "non_missing_count": 1208,
+          "missing_count": 0,
+          "unique_count": 1208,
+          "top_values": [
+            [
+              "kidney biopsy, archetype1",
+              1
+            ],
+            [
+              "kidney biopsy, archetype10",
+              1
+            ],
+            [
+              "kidney biopsy, archetype100",
+              1
+            ],
+            [
+              "kidney biopsy, archetype1000",
+              1
+            ],
+            [
+              "kidney biopsy, archetype1001",
+              1
+            ],
+            [
+              "kidney biopsy, archetype1002",
+              1
+            ]
+          ]
+        },
+        {
+          "field_name": "ah",
+          "non_missing_count": 918,
+          "missing_count": 290,
+          "unique_count": 5,
+          "top_values": [
+            [
+              "0",
+              401
+            ],
+            [
+              "1",
+              190
+            ],
+            [
+              "3",
+              165
+            ],
+            [
+              "2",
+              161
+            ],
+            [
+              "#N/A!",
+              1
+            ]
+          ]
+        },
+        {
+          "field_name": "archetype cluster",
+          "non_missing_count": 1208,
+          "missing_count": 0,
+          "unique_count": 6,
+          "top_values": [
+            [
+              "1",
+              774
+            ],
+            [
+              "4",
+              139
+            ],
+            [
+              "5",
+              136
+            ],
+            [
+              "2",
+              81
+            ],
+            [
+              "6",
+              51
+            ],
+            [
+              "3",
+              27
+            ]
+          ]
+        },
+        {
+          "field_name": "c4d",
+          "non_missing_count": 1208,
+          "missing_count": 0,
+          "unique_count": 16,
+          "top_values": [
+            [
+              "0",
+              1013
+            ],
+            [
+              "3",
+              45
+            ],
+            [
+              "2",
+              41
+            ],
+            [
+              "1",
+              38
+            ],
+            [
+              "Pos",
+              22
+            ],
+            [
+              "Not done",
+              22
+            ],
+            [
+              "pos",
+              8
+            ],
+            [
+              "Neg",
+              8
+            ],
+            [
+              "Pending",
+              3
+            ],
+            [
+              "trace",
+              2
+            ],
+            [
+              "pos trace",
+              1
+            ],
+            [
+              "neg",
+              1
+            ]
+          ]
+        },
+        {
+          "field_name": "cg",
+          "non_missing_count": 940,
+          "missing_count": 268,
+          "unique_count": 5,
+          "top_values": [
+            [
+              "0",
+              757
+            ],
+            [
+              "1",
+              70
+            ],
+            [
+              "3",
+              56
+            ],
+            [
+              "2",
+              56
+            ],
+            [
+              "#N/A!",
+              1
+            ]
+          ]
+        },
+        {
+          "field_name": "ci",
+          "non_missing_count": 939,
+          "missing_count": 269,
+          "unique_count": 5,
+          "top_values": [
+            [
+              "1",
+              331
+            ],
+            [
+              "0",
+              248
+            ],
+            [
+              "2",
+              235
+            ],
+            [
+              "3",
+              124
+            ],
+            [
+              "#N/A!",
+              1
+            ]
+          ]
+        },
+        {
+          "field_name": "ct",
+          "non_missing_count": 940,
+          "missing_count": 268,
+          "unique_count": 5,
+          "top_values": [
+            [
+              "1",
+              395
+            ],
+            [
+              "0",
+              247
+            ],
+            [
+              "2",
+              198
+            ],
+            [
+              "3",
+              99
+            ],
+            [
+              "#N/A!",
+              1
+            ]
+          ]
+        },
+        {
+          "field_name": "cv",
+          "non_missing_count": 863,
+          "missing_count": 345,
+          "unique_count": 5,
+          "top_values": [
+            [
+              "0",
+              369
+            ],
+            [
+              "1",
+              238
+            ],
+            [
+              "2",
+              179
+            ],
+            [
+              "3",
+              76
+            ],
+            [
+              "#N/A!",
+              1
+            ]
+          ]
+        },
+        {
+          "field_name": "d96",
+          "non_missing_count": 1208,
+          "missing_count": 0,
+          "unique_count": 13,
+          "top_values": [
+            [
+              "NOMOA",
+              274
+            ],
+            [
+              "ABMR",
+              215
+            ],
+            [
+              "IFTA",
+              145
+            ],
+            [
+              "Bord.",
+              109
+            ],
+            [
+              "GN",
+              97
+            ],
+            [
+              "AKI",
+              96
+            ],
+            [
+              "TCMR",
+              87
+            ],
+            [
+              "Mixed",
+              41
+            ],
+            [
+              "TG",
+              40
+            ],
+            [
+              "BK",
+              37
+            ],
+            [
+              "Other",
+              25
+            ],
+            [
+              "ABMRsusp",
+              24
+            ]
+          ]
+        },
+        {
+          "field_name": "g",
+          "non_missing_count": 945,
+          "missing_count": 263,
+          "unique_count": 5,
+          "top_values": [
+            [
+              "0",
+              667
+            ],
+            [
+              "1",
+              157
+            ],
+            [
+              "2",
+              87
+            ],
+            [
+              "3",
+              33
+            ],
+            [
+              "#N/A!",
+              1
+            ]
+          ]
+        },
+        {
+          "field_name": "i",
+          "non_missing_count": 955,
+          "missing_count": 253,
+          "unique_count": 5,
+          "top_values": [
+            [
+              "0",
+              646
+            ],
+            [
+              "1",
+              176
+            ],
+            [
+              "2",
+              74
+            ],
+            [
+              "3",
+              58
+            ],
+            [
+              "#N/A!",
+              1
+            ]
+          ]
+        },
+        {
+          "field_name": "ifta (0, <10%, \u226510%)",
+          "non_missing_count": 1208,
+          "missing_count": 0,
+          "unique_count": 4,
+          "top_values": [
+            [
+              "-",
+              974
+            ],
+            [
+              "\u226510%",
+              108
+            ],
+            [
+              "<10%",
+              86
+            ],
+            [
+              "0",
+              40
+            ]
+          ]
+        },
+        {
+          "field_name": "in i-ifta set n=234?",
+          "non_missing_count": 1208,
+          "missing_count": 0,
+          "unique_count": 2,
+          "top_values": [
+            [
+              "0",
+              974
+            ],
+            [
+              "1",
+              234
+            ]
+          ]
+        },
+        {
+          "field_name": "mmdx",
+          "non_missing_count": 1208,
+          "missing_count": 0,
+          "unique_count": 5,
+          "top_values": [
+            [
+              "-",
+              974
+            ],
+            [
+              "NR",
+              132
+            ],
+            [
+              "ABMR",
+              66
+            ],
+            [
+              "TCMR",
+              24
+            ],
+            [
+              "Mixed",
+              12
+            ]
+          ]
+        },
+        {
+          "field_name": "ptc",
+          "non_missing_count": 937,
+          "missing_count": 271,
+          "unique_count": 5,
+          "top_values": [
+            [
+              "0",
+              636
+            ],
+            [
+              "2",
+              122
+            ],
+            [
+              "1",
+              121
+            ],
+            [
+              "3",
+              57
+            ],
+            [
+              "#N/A!",
+              1
+            ]
+          ]
+        },
+        {
+          "field_name": "t",
+          "non_missing_count": 954,
+          "missing_count": 254,
+          "unique_count": 5,
+          "top_values": [
+            [
+              "0",
+              683
+            ],
+            [
+              "1",
+              149
+            ],
+            [
+              "2",
+              66
+            ],
+            [
+              "3",
+              55
+            ],
+            [
+              "#N/A!",
+              1
+            ]
+          ]
+        },
+        {
+          "field_name": "tissue",
+          "non_missing_count": 1208,
+          "missing_count": 0,
+          "unique_count": 1,
+          "top_values": [
+            [
+              "kidney",
+              1208
+            ]
+          ]
+        },
+        {
+          "field_name": "v",
+          "non_missing_count": 904,
+          "missing_count": 304,
+          "unique_count": 5,
+          "top_values": [
+            [
+              "0",
+              870
+            ],
+            [
+              "1",
+              23
+            ],
+            [
+              "2",
+              7
+            ],
+            [
+              "3",
+              3
+            ],
+            [
+              "#N/A!",
+              1
+            ]
+          ]
+        }
+      ],
+      "supplementary_files": [
+        "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE98nnn/GSE98320/suppl/GSE98320_RAW.tar"
+      ],
+      "has_explicit_patient_id_field": false,
+      "has_explicit_center_field": false,
+      "has_histology_label_field": true,
+      "has_molecular_label_field": true,
+      "expression_summary": {
+        "n_probes": 49395,
+        "n_samples": 1208,
+        "n_missing_cells": 0,
+        "n_non_numeric_cells": 0,
+        "min_value": 0.681836462,
+        "max_value": 15.38045199,
+        "estimated_scale": "likely_log2_or_normalized",
+        "sample_id_header_matches_metadata": true
+      },
+      "audit_warnings": [
+        "No explicit patient/subject ID field detected in Series Matrix characteristics; patient-disjoint CV cannot be guaranteed without verifying repeat-biopsy identifiers.",
+        "No explicit center/site ID field detected; leave-one-center-out CV cannot be run directly."
+      ]
+    },
+    "GSE129166": {
+      "dataset_id": "GSE129166",
+      "source_file": "data\\raw\\geo\\GSE129166\\GSE129166_series_matrix.txt.gz",
+      "file_size_bytes": 63108158,
+      "sha256": "e5f5ab8eb6863b56ccaebdf437e49a5129b1282e1180f3f45333dc595388cd04",
+      "series_title": "Gene expression profiling in patients with a kidney transplantation",
+      "platform_ids": [
+        "GPL570"
+      ],
+      "n_metadata_samples": 212,
+      "sample_id_prefix_examples": [
+        "GSM3701699",
+        "GSM3701700",
+        "GSM3701701",
+        "GSM3701702",
+        "GSM3701703"
+      ],
+      "characteristic_fields": [
+        {
+          "field_name": "sample_source_name_ch1",
+          "non_missing_count": 212,
+          "missing_count": 0,
+          "unique_count": 212,
+          "top_values": [
+            [
+              "BIOPSY_1113",
+              1
+            ],
+            [
+              "BIOPSY_1130",
+              1
+            ],
+            [
+              "BIOPSY_1139",
+              1
+            ],
+            [
+              "BIOPSY_1205",
+              1
+            ],
+            [
+              "BIOPSY_1314",
+              1
+            ],
+            [
+              "BIOPSY_1386",
+              1
+            ],
+            [
+              "BIOPSY_1511",
+              1
+            ],
+            [
+              "BIOPSY_1587",
+              1
+            ],
+            [
+              "BIOPSY_1694",
+              1
+            ],
+            [
+              "BIOPSY_1986",
+              1
+            ],
+            [
+              "BIOPSY_2030",
+              1
+            ],
+            [
+              "BIOPSY_2294",
+              1
+            ]
+          ]
+        },
+        {
+          "field_name": "sample_title",
+          "non_missing_count": 212,
+          "missing_count": 0,
+          "unique_count": 212,
+          "top_values": [
+            [
+              "BIOPSY_1113",
+              1
+            ],
+            [
+              "BIOPSY_1130",
+              1
+            ],
+            [
+              "BIOPSY_1139",
+              1
+            ],
+            [
+              "BIOPSY_1205",
+              1
+            ],
+            [
+              "BIOPSY_1314",
+              1
+            ],
+            [
+              "BIOPSY_1386",
+              1
+            ]
+          ]
+        },
+        {
+          "field_name": "abmr (no: 0_yes:1)",
+          "non_missing_count": 212,
+          "missing_count": 0,
+          "unique_count": 2,
+          "top_values": [
+            [
+              "0",
+              160
+            ],
+            [
+              "1",
+              52
+            ]
+          ]
+        },
+        {
+          "field_name": "date of sample",
+          "non_missing_count": 212,
+          "missing_count": 0,
+          "unique_count": 85,
+          "top_values": [
+            [
+              "2013-06-06",
+              7
+            ],
+            [
+              "2013-11-12",
+              7
+            ],
+            [
+              "2013-05-06",
+              6
+            ],
+            [
+              "2013-08-06",
+              6
+            ],
+            [
+              "2013-10-03",
+              5
+            ],
+            [
+              "2013-06-26",
+              5
+            ],
+            [
+              "2013-10-31",
+              5
+            ],
+            [
+              "2013-08-20",
+              5
+            ],
+            [
+              "2013-08-26",
+              4
+            ],
+            [
+              "2013-10-17",
+              4
+            ],
+            [
+              "2013-10-08",
+              4
+            ],
+            [
+              "2013-10-29",
+              4
+            ]
+          ]
+        },
+        {
+          "field_name": "tcmr (no: 0_borderline:1_tcmr:2)",
+          "non_missing_count": 212,
+          "missing_count": 0,
+          "unique_count": 3,
+          "top_values": [
+            [
+              "0",
+              166
+            ],
+            [
+              "1",
+              35
+            ],
+            [
+              "2",
+              11
+            ]
+          ]
+        },
+        {
+          "field_name": "tissue",
+          "non_missing_count": 212,
+          "missing_count": 0,
+          "unique_count": 2,
+          "top_values": [
+            [
+              "BLOOD",
+              117
+            ],
+            [
+              "kidney allograft biopsy",
+              95
+            ]
+          ]
+        }
+      ],
+      "supplementary_files": [
+        "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE129nnn/GSE129166/suppl/GSE129166_RAW.tar"
+      ],
+      "has_explicit_patient_id_field": false,
+      "has_explicit_center_field": false,
+      "has_histology_label_field": true,
+      "has_molecular_label_field": false,
+      "expression_summary": {
+        "n_probes": 54675,
+        "n_samples": 212,
+        "n_missing_cells": 0,
+        "n_non_numeric_cells": 0,
+        "min_value": 2.315361798,
+        "max_value": 15.30058673,
+        "estimated_scale": "likely_log2_or_normalized",
+        "sample_id_header_matches_metadata": true
+      },
+      "audit_warnings": [
+        "No explicit patient/subject ID field detected in Series Matrix characteristics; patient-disjoint CV cannot be guaranteed without verifying repeat-biopsy identifiers.",
+        "No explicit center/site ID field detected; leave-one-center-out CV cannot be run directly."
+      ]
+    }
+  },
+  "platforms": {
+    "GPL15207": {
+      "platform_id": "GPL15207",
+      "sha256": "c2b0e23aa01202f6919131851d06bbe66a6ed2eb3b5986fa0bc67a81421702f7",
+      "n_probes_total": 49395,
+      "n_probes_with_symbol": 46890,
+      "n_unique_gene_symbols": 18838,
+      "symbol_column_used": "Gene Symbol"
+    },
+    "GPL570": {
+      "platform_id": "GPL570",
+      "sha256": "d7cd44352127b1e34f3a720ebea86093ef255a38f1612a85a2962b71bde8f394",
+      "n_probes_total": 54675,
+      "n_probes_with_symbol": 42901,
+      "n_unique_gene_symbols": 20843,
+      "symbol_column_used": "Gene symbol"
+    }
+  },
+  "platform_gene_overlaps": [
+    {
+      "left_platform": "GPL15207",
+      "right_platform": "GPL570",
+      "left_unique_genes": 18838,
+      "right_unique_genes": 20843,
+      "overlapping_genes": 17115,
+      "jaccard_index": 0.7584,
+      "coverage_of_left": 0.9085,
+      "coverage_of_right": 0.8211
+    }
+  ]
+}

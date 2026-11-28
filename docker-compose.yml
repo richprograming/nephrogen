@@ -1,0 +1,30 @@
+services:
+  nephrogen-core:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: nephrogen-core
+    volumes:
+      - ./data/metadata:/app/data/metadata:ro
+      - ./experiments:/app/experiments
+      - ./configs:/app/configs:ro
+    environment:
+      NEPHROGEN_ENV: "research_local_cpu"
+      PYTHONHASHSEED: "42"
+    command: ["python", "scripts/verify_foundation.py"]
+
+  metadata-db:
+    image: postgres:16-alpine
+    container_name: nephrogen-metadata-db
+    profiles: ["db"]
+    environment:
+      POSTGRES_USER: "${NEPHROGEN_DB_USER:-nephrogen}"
+      POSTGRES_PASSWORD: "${NEPHROGEN_DB_PASSWORD:-change_me_local_only}"
+      POSTGRES_DB: "${NEPHROGEN_DB_NAME:-nephrogen_research}"
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - nephrogen_pgdata:/var/lib/postgresql/data
+
+volumes:
+  nephrogen_pgdata:

@@ -1,0 +1,32 @@
+# NEPHROGEN Stage 3: Cross-Compartment Validation of Hypothesis H3 (PBMC vs. Kidney Allograft)
+# PBMC scRNA-seq cohorts: GSE298312 (10x whole-transcriptome) & GSE224445 (BD Rhapsody targeted 399-gene)
+# Bulk target cohorts: GSE98320 (1,208 biopsies), GSE129166_BIOPSY (n=95), GSE129166_BLOOD (n=117)
+
+experiment_name: "stage3_cross_compartment_h3_v0_4"
+description: >-
+  Formally test Hypothesis H3 by extracting PBMC immune-state and dysfunction/rejection gene
+  programs from GSE298312 and GSE224445 (within-cartridge BPAR vs STA), measuring permutation-
+  validated concordance against kidney intragraft immune vs. parenchymal/endothelial/fibrotic
+  axes in GSE98320, and running cross-compartment predictive and zero-shot blood transfer audits.
+random_seed: 42
+allow_synthetic_data: false
+
+compute:
+  device: "cpu"
+  max_workers: 4
+  memory_budget_gb: 8.0
+  require_sparse_single_cell: true
+
+validation:
+  n_splits: 5
+  group_column: "subject_id"
+  conformal_alpha: 0.10
+  calibration_bins: 10
+
+preprocessing:
+  min_gene_variance: 1.0e-6
+  standardize_within_fold: true
+
+deconvolution:
+  normalize_proportions: true
+  non_negative: true

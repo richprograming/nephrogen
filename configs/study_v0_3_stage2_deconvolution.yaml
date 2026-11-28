@@ -1,0 +1,31 @@
+# NEPHROGEN Stage 2: Sparse scRNA-seq Cellular Reference (GSE151671),
+# NNLS Deconvolution, Mechanistic Discordance Decomposition & H0/H1/H2 Ablations
+
+experiment_name: "stage2_cellular_deconvolution_v0_3"
+description: >-
+  Build a sparse kidney allograft cellular-state reference from GSE151671, deconvolve GSE98320
+  and GSE129166 biopsies, decompose discordant histology-molecular strata and BK vs TCMR with
+  BH-FDR control, and run 4-arm ablation benchmarks (Bulk-only, Cellular-only, Integrated,
+  and Matched-Size Random-Signature Negative Control).
+random_seed: 42
+allow_synthetic_data: false
+
+compute:
+  device: "cpu"
+  max_workers: 4
+  memory_budget_gb: 8.0
+  require_sparse_single_cell: true
+
+validation:
+  n_splits: 5
+  group_column: "subject_id"
+  conformal_alpha: 0.10
+  calibration_bins: 10
+
+preprocessing:
+  min_gene_variance: 1.0e-6
+  standardize_within_fold: true
+
+deconvolution:
+  normalize_proportions: true
+  non_negative: true

@@ -1,0 +1,28 @@
+# NEPHROGEN Milestone 01 Synthetic Smoke-Test Protocol
+# WARNING: Uses exclusively SYNTHETIC data for software pipeline verification.
+# Metrics produced by this config have ZERO biological or clinical meaning.
+
+experiment_name: "SYNTHETIC_SMOKE_v0_1"
+description: "End-to-end engineering verification of NEPHROGEN ingestion, deconvolution, validation, and explainability pipelines using synthetic fixtures."
+random_seed: 42
+allow_synthetic_data: true
+
+compute:
+  device: "cpu"
+  max_workers: 2
+  memory_budget_gb: 4.0
+  require_sparse_single_cell: true
+
+validation:
+  n_splits: 4
+  group_column: "subject_id"
+  conformal_alpha: 0.10
+  calibration_bins: 5
+
+preprocessing:
+  min_gene_variance: 1.0e-6
+  standardize_within_fold: true
+
+deconvolution:
+  normalize_proportions: true
+  non_negative: true

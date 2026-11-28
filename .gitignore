@@ -1,0 +1,43 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Research data binaries (managed via provenance manifests / DVC, never committed to git)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Experiment output artifacts
+experiments/*
+!experiments/README.md
+
+# Secrets & local environment
+.env
+.env.*
+*.pem
+*.key
+
+# Frontend Next.js build & dependencies
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/next-env.d.ts
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
